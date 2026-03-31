@@ -4,13 +4,13 @@
 **Version:** 3.3 (Stable)  
 **Language:** Batch / PowerShell  
 
-## 🛡️ Overview
+##  Overview
 
 **WindowSOPS** is a lightweight, standalone security auditing tool designed for Windows System Administrators and Forensic Analysts. It combines the speed of native Batch commands with the power of PowerShell to perform deep system analysis, detect suspicious activities, and audit security configurations without requiring external installation.
 
 It automatically generates a detailed log file for every session, ensuring you have a record of the audit.
 
-## 🚀 Features
+##  Features
 
 WindowSOPS includes 8 powerful modules:
 
@@ -31,7 +31,7 @@ WindowSOPS includes 8 powerful modules:
     *   Extracts recent User Creation events (Event ID 4720).
 8.  **Integrity & Update Status**: Checks for pending reboots, lists the last 10 installed Hotfixes, and runs System File Checker (`sfc`).
 
-## 📋 Menu Options
+##  Menu Options
 
 ```text
 [1] Deep System Audit (HW, IP, Disk)
@@ -46,14 +46,14 @@ WindowSOPS includes 8 powerful modules:
 [G] GitHub
 [Q] Exit
 ```
-## ⚙️ Installation & Usage
+##  Installation & Usage
 1.  Download the source code.
 2.  Save the file with a .bat extension (e.g., WindowSOPS.bat).
 3.  Right-click the file and select "Run as Administrator".
 *  Note: Admin privileges are required to access Event Logs, System Files, and Network details.
-## 📂 Logging
+##  Logging
 The tool automatically saves a report file named WS_Report.txt.
 *  Default Location: The same folder where the script is located.
 *  Fallback Location: If the script is run from a protected folder (like System32), the log is saved to %TEMP%\WS_Report.txt.
-## ⚠️ Disclaimer
+##  Disclaimer
 This tool is provided for educational and administrative purposes only. I am not responsible for any misuse or damage caused by this tool. Always ensure you have permission to audit the target system.
